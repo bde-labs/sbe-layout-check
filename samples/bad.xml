@@ -1,0 +1,4 @@
+<messageSchema id="1" version="1"><types>
+<composite name="messageHeader"><type name="blockLength" primitiveType="uint16"/><type name="templateId" primitiveType="uint16"/><type name="schemaId" primitiveType="uint16"/><type name="version" primitiveType="uint16"/></composite>
+<type name="bad" primitiveType="uint16" presence="optional" nullValue="65536"/>
+</types><message name="Parcel" id="1" blockLength="1"><field name="amount" type="int32"/></message></messageSchema>
